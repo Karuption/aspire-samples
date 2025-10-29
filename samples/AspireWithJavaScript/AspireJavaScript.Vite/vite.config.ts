@@ -7,6 +7,11 @@ export default defineConfig(({ mode }) => {
 
     return {
         plugins: [react()],
+        define: {
+            OTEL_EXPORTER_OTLP_ENDPOINT: JSON.stringify(env.OTEL_EXPORTER_OTLP_ENDPOINT),
+            OTEL_SERVICE_NAME: JSON.stringify(env.OTEL_SERVICE_NAME),
+            OTEL_EXPORTER_OTLP_HEADERS: JSON.stringify(`{"${env.OTEL_EXPORTER_OTLP_HEADERS.replace("=", '":"')}"}`),
+        },
         server: {
             port: parseInt(env.VITE_PORT),
             proxy: {
