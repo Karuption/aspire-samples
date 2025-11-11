@@ -17,7 +17,7 @@
     <PackageReference Include="Aspire.Azure.Storage.Blobs" Version="9.5.0" />
     <PackageReference Include="Aspire.Azure.Storage.Queues" Version="9.5.0" />
     <PackageReference Include="SkiaSharp" Version="3.116.1" />
-    <PackageReference Include="SkiaSharp.NativeAssets.Linux.NoDependencies" Version="3.116.1" />
+    <PackageReference Include="SkiaSharp.NativeAssets.Linux.NoDependencies" Version="3.119.1" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\ImageGallery.ServiceDefaults\ImageGallery.ServiceDefaults.csproj" />
